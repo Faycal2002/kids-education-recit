@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #111827;
+  --color-deep: #0b1020;
+  --color-primary: #7c3aed;
+  --color-lavender: #a78bfa;
+  --color-snow: #f8fafc;
+  --color-muted: #94a3b8;
+
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-float-slow: float 9s ease-in-out infinite;
+  --animate-spin-slow: spin 24s linear infinite;
+  --animate-spin-reverse: spin-reverse 32s linear infinite;
+  --animate-pulse-glow: pulse-glow 4s ease-in-out infinite;
+  --animate-scan: scan 3.5s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+  }
+  @keyframes spin-reverse {
+    to { transform: rotate(-360deg); }
+  }
+  @keyframes pulse-glow {
+    0%, 100% { opacity: 0.55; transform: scale(1); }
+    50% { opacity: 0.9; transform: scale(1.06); }
+  }
+  @keyframes scan {
+    0%, 100% { transform: translateY(-40%); opacity: 0; }
+    20%, 80% { opacity: 0.8; }
+    50% { transform: translateY(40%); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-deep);
+  color: var(--color-snow);
+}
+
+::selection {
+  background: rgb(124 58 237 / 0.45);
+}
+
+/* Subtle grid backdrop used behind sections */
+.bg-grid {
+  background-image:
+    linear-gradient(rgb(167 139 250 / 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(167 139 250 / 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+}
+
+.text-gradient {
+  background: linear-gradient(110deg, #f8fafc 10%, #a78bfa 55%, #7c3aed 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
