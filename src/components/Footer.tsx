@@ -4,7 +4,7 @@ import { navLinks } from "@/lib/navigation";
 
 const accountLinks = [
   { label: "Sign in", href: "#" },
-  { label: "Get Started", href: "#" },
+  { label: "Get Started", href: "/dashboard" },
 ];
 
 export default function Footer() {

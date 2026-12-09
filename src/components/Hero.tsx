@@ -28,7 +28,7 @@ export default function Hero() {
           </p>
 
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row lg:justify-start">
-            <Button size="lg" className="w-full sm:w-auto">
+            <Button href="/dashboard" size="lg" className="w-full sm:w-auto">
               Start Learning
               <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Button>

@@ -48,7 +48,7 @@ export default function Navbar() {
           <Button variant="ghost" size="sm">
             Sign in
           </Button>
-          <Button size="sm">Get Started</Button>
+          <Button href="/dashboard" size="sm">Get Started</Button>
         </div>
 
         <button
@@ -84,7 +84,7 @@ export default function Navbar() {
             <Button variant="secondary" onClick={close}>
               Sign in
             </Button>
-            <Button onClick={close}>Get Started</Button>
+            <Button href="/dashboard" onClick={close}>Get Started</Button>
           </div>
         </div>
       </div>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export default function Logo({ href = "#home" }: { href?: string }) {
+export default function Logo({ href = "/" }: { href?: string }) {
   return (
     <Link href={href} className="group flex items-center gap-2.5" aria-label="Hissa AI home">
       <span className="relative grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-primary to-lavender shadow-[0_0_20px_-4px_rgb(124_58_237/0.8)] transition-transform duration-300 group-hover:rotate-6">
